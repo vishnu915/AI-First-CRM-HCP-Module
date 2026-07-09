@@ -121,15 +121,3 @@ npm run dev
 | Dr. Rajesh Patel | General Practitioner | City Clinic     | Mumbai    |
 | Dr. Anita Verma  | Endocrinologist      | Max Hospital    | Bangalore |
 
----
-
-## 🎬 Video Walkthrough & Submission
-
-**Submission Link**: [https://forms.gle/NFXPou3mgrB4Px1u5](https://forms.gle/NFXPou3mgrB4Px1u5)
-
-The 10–15 minute video covers:
-
-1. Live demo of all **5 LangGraph tools** functioning via chat.
-2. Architecture explanation — how chat input flows into Redux form updates.
-3. Code walkthrough — `agent.py` (StateGraph) and `tools.py` (SQL vs LLM logic).
-4. PhRMA compliance logic and strategic recommendation reasoning.
